@@ -1,17 +1,17 @@
 class Flightstack < Formula
   desc "CLI and Agent for FlightStack - Self-hosted CI/CD for Flutter"
   homepage "https://flightstack.dev"
-  version "1.6.8"
+  version "1.6.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/voostack/flightstack-releases/releases/download/cli-v1.6.8/flightstack-1.6.8-macos-arm64.tar.gz"
-      sha256 "cdba9a1fac87da9ad6b5b94a269167a91ec704b13b23e85d651bb66aab100348"
+      url "https://github.com/voostack/flightstack-releases/releases/download/cli-v1.6.9/flightstack-1.6.9-macos-arm64.tar.gz"
+      sha256 "5f8eed6203de188481a3535b312b5f2312b0cb2b3ab3a0438ce051805a3fe608"
     end
     on_intel do
-      url "https://github.com/voostack/flightstack-releases/releases/download/cli-v1.6.8/flightstack-1.6.8-macos-x64.tar.gz"
-      sha256 "1807c687a00422dcbba78b5edf9eeafd1d0a7f46f0be4453f29c30c2f244864a"
+      url "https://github.com/voostack/flightstack-releases/releases/download/cli-v1.6.9/flightstack-1.6.9-macos-x64.tar.gz"
+      sha256 "2e4c9dad1aa75f57b766060cb728ae22445f51ae8631746010f5f4c15ae00597"
     end
   end
 
